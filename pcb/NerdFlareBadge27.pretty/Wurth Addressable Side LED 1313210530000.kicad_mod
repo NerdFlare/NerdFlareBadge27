@@ -1,0 +1,219 @@
+(footprint "Wurth Addressable Side LED 1313210530000"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.635 0)
+		(layer "F.SilkS")
+		(uuid "aeef991d-db69-4507-8814-a210c9681bf5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Wurth Addressable Side LED 1313210530000"
+		(at 0 1.865 0)
+		(layer "F.Fab")
+		(uuid "5a9f1266-4db8-4c6b-8199-920e7553899f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7e187a6-f197-4151-9762-98daa8d67b7e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fd6a7e8a-33b1-416d-82eb-4424ae862043")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_arc
+		(start -0.985 -0.75)
+		(mid 0 -1.360837)
+		(end 0.985 -0.750001)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9ebe3bd-4fd2-446b-b8e0-f99b074177d2")
+	)
+	(fp_circle
+		(center 1.4 -0.9)
+		(end 1.5 -0.9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "4a671463-ec0b-4e8d-a65c-91f21dea06a9")
+	)
+	(fp_poly
+		(pts
+			(xy -1.9 -1.55) (xy 1.9 -1.55) (xy 1.9 0.8) (xy -1.9 0.8)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.CrtYd")
+		(uuid "92f44ed8-8d1b-40cf-9e82-b633e146d889")
+	)
+	(fp_line
+		(start -1.6 -0.24)
+		(end -1.6 0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2cdfa4e8-3c17-4ca2-8033-8cf9bfae3c39")
+	)
+	(fp_line
+		(start -1.6 0.24)
+		(end 1.6 0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "97da2750-21d0-4265-b132-f67abe91cc60")
+	)
+	(fp_line
+		(start -1 -0.26)
+		(end -1 -0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "91d577ce-7500-41c3-8805-0c1c8dbb43e4")
+	)
+	(fp_line
+		(start -1 -0.24)
+		(end -1.6 -0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "869574b2-facf-470d-aa93-da23dfae41e0")
+	)
+	(fp_line
+		(start 1 -0.26)
+		(end 1 -0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f9e22a77-aec2-4e82-9679-16bb71216d0f")
+	)
+	(fp_line
+		(start 1 -0.24)
+		(end -1 -0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d414094f-480a-49ff-adb5-2d74e898305e")
+	)
+	(fp_line
+		(start 1.6 -0.24)
+		(end 1 -0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ca9f93be-8bcf-445b-a1a1-478ff6f44595")
+	)
+	(fp_line
+		(start 1.6 0.24)
+		(end 1.6 -0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e9db2e69-fced-42dd-b8a7-f40574fbe17c")
+	)
+	(fp_arc
+		(start -1 -0.26)
+		(mid 0 -1.262503)
+		(end 1 -0.26)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "79e89847-e1fa-4c5c-8a38-89e43d55bbcd")
+	)
+	(pad "1" smd rect
+		(at 1.4 0)
+		(size 0.6 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "34b41e8c-5f26-4b1b-8cd9-b7190638dc39")
+	)
+	(pad "2" smd rect
+		(at 0.45 0.325)
+		(size 0.6 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "f7196644-4c00-485d-9b55-8c4a67e7a9e4")
+	)
+	(pad "3" smd rect
+		(at -0.45 0.325)
+		(size 0.6 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "19bdd79c-fa01-436a-bf68-a94e6e802767")
+	)
+	(pad "4" smd rect
+		(at -1.4 0)
+		(size 0.6 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "04341ecb-7c1e-4959-8321-9097b1ffebdb")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/STP_WL-ICLED_1313210530000_rev1.stp"
+		(offset
+			(xyz 0 0 0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -180)
+		)
+	)
+)
